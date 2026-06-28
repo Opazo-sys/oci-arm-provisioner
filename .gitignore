@@ -1,0 +1,9 @@
+# Variáveis de ambiente / segredos
+.env
+*.env
+
+# Logs gerados pelo script
+*.log
+
+# Arquivos de sistema
+.DS_Store
