@@ -20,7 +20,7 @@
 #   2. chmod +x oci_provision_retry.sh
 #   3. ./oci_provision_retry.sh
 #
-# Autor: Max (Opazo-sys)
+# Autor: Aphonsus Maximus
 
 set -uo pipefail
 
